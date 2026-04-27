@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Resident Evil 7: Biohazard</title>
+        <link rel="stylesheet" href="../css/css.css">
+        <style>
+            /* Estilo específico para que el mapa se vea bien */
+            #mapa { 
+                height: 450px; 
+                width: 100%; 
+                border: 3px solid #5e1111; /* Borde rojo Baker */
+                margin-top: 20px; 
+            }
+        </style>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+        <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+    </head>
+    <!--Usamos el Header para el menú de navegación-->
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="../index.html"><img src="../img/Capcomlogo.png" width="40" height="40" alt="logo Empresa"></a></li>
+                    <li><a href="../index.html">Página Principal</a></li>
+                    <li><a href="../paginas_extra/galeria.html">Galería</a></li>
+                    <li><a href="../paginas_extra/presupuesto.html">Presupuesto inicial</a></li>
+                    <li><a href="../paginas_extra/contacto.html"><img src="../img/umbrella.jpg"  width="40" height="40" alt="página actual"></a></li>
+                    
+                </ul>
+            </nav>
+        </header>
+        <!--Informacion de la empresa-->
+        <main class="centrado">
+
+           <p class="titulo">UBICACIÓN DE NUESTRAS OFICINAS</p>
+            <div class="seccion-formulario">
+                <h3>DATOS DE LA SEDE CENTRAL</h3>
+                <p><strong>Ubicación:</strong> C. Teruel, 28934 Móstoles, Madrid (España)</p>
+                <p><strong>Contacto:</strong> +34 912 345 678 (CapCom Móstoles)</p>
+                <p><strong>Email:</strong> soporte.re7@masterd.es</p>
+                <p class="nota">Haz clic en el mapa para calcular tu ruta de llegada a nuestra oficina.</p>
+                <div id="mapa"></div>
+            </div>
+        </main>
+
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+        <script src="../js/contactanos.js"></script>
+
+        <!--Usamos el Footer para las redes sociales-->
+        <footer class="centrado">
+
+            <a href="https://www.instagram.com/officialpvz/?hl=es">
+                <img class="RRSS" src="../img/Instagram.png" alt="instagram" width="1000" height="1000">
+            </a>
+            <a href="https://www.facebook.com/plantsversuszombies/?locale=es_ES">
+                <img class="RRSS" src="../img/Facebookpng.png" alt="facebook" width="1200" height="1201">
+            </a>
+            <a href="https://x.com/plantsvszombies?lang=es">
+                <img class="RRSS" src="../img/Twitter.png" alt="X" width="512" height="512"> 
+            </a>
+
+            <p class="direccion">
+                CapCom <br>
+                C. Teruel, 28934 Móstoles, Madrid
+            </p>
+
+            <div class="legal">
+                <p>Aviso Legal | Política de Privacidad</p>
+            </div>
+            
+        </footer>
+
+
+    </body>
+</html>

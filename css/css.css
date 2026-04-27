@@ -1,0 +1,480 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/casa_baker.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: grid;
+    grid-template-rows: auto 1fr auto; 
+}
+
+
+/* -----------------------HEADER-------------------- */
+
+nav{
+    width: 70%;
+    background-color: white;
+    position: sticky;
+    top: 10px; 
+    left: 0;
+    right: 0;
+    z-index: 2;
+    margin: 10px auto; 
+    border-radius: 100px;
+}
+
+nav ul{
+    height: 50px;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav ul li{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-around;
+    align-items: center;
+    background-image:"maceta.webp";
+    
+}
+
+/* -------------------MAIN-------------------------- */
+
+main {
+    color: #f0f0f0; 
+    width: 70%;
+    margin: 0 auto; 
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT';
+    padding: 20px;
+    border: 1px solid #222;
+    backdrop-filter: blur(4px); 
+}
+
+.titulo{
+    position: static;
+    text-decoration:underline;
+    margin: auto;
+    text-align: center;
+    font-size: 50px;
+}
+
+.subtitulo{
+    position: static;
+    margin: auto;
+    text-align: center;
+    font-size: 30px;
+}
+
+.subrayado{
+    text-decoration: underline;
+}
+
+.centrado{
+    text-align: center;
+}
+
+.logo{
+    width:800px; 
+    height:400px;
+}
+
+.personajes{
+    text-decoration: underline;
+}
+
+p{
+    text-indent: 30px;
+    margin-top: 20px;    
+    padding: 10px;
+}
+
+/*----------MENU DESPLEGABLE------------*/
+.contenedor-desplegable {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.acordeon-item {
+    background-color: #1a1a1a; 
+    border: 1px solid #333;
+    margin-bottom: 5px;
+}
+
+.acordeon-header {
+    width: 100%;
+    padding: 15px;
+    background-color: #262626;
+    color: #e6e6e6;
+    text-align: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background 0.3s;
+    position: relative;
+}
+
+.acordeon-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    background-color: #111;
+}
+
+.acordeon-content ul {
+    padding: 20px;
+    list-style: none;
+    color: #ebe8e8;
+    font-family: 'Courier New', Courier, monospace; /* Damos efecto de maquina de escribir antigua (como en todos los resident evil) */
+    line-height: 1.6;
+    color: #b0b0b0;
+}
+.personajes{
+    color: #8dbb5e;
+    font-weight: bold;
+}
+
+.acordeon-item.active .acordeon-content {
+    max-height: 1200px; 
+}
+
+/* --- ESTILO WINTERS --- */
+.clase-winters .acordeon-header:hover {
+    background-color: #d2b48c;
+    background-image: url('../img/papel.png'); 
+    background-size: cover;
+    background-position: center;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+}
+
+/* --- ESTILO BAKER --- */
+.clase-baker .acordeon-header:hover {
+    background-color: #1a1a1a;
+    background-image: url('../img/sangre.png'); 
+    background-repeat: repeat-x;
+    background-size: contain;
+    color:#000;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+    transition: color 0.3s;
+}
+
+.clase-baker.active .acordeon-header {
+    background-color: #5e1111;
+}
+
+/*--------------------Tablon anuncios-----------------*/
+.ventana-carrusel {
+    overflow: hidden; /* Oculta las noticias que no están a la vista */
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid #333;
+}
+
+.track-carrusel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.tarjeta-noticia {
+    flex: 0 0 100%;
+    box-sizing: border-box;
+    background-color: rgba(26, 26, 26, 0.9);
+    border-left: 4px solid #5e1111;
+    padding: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.tarjeta-noticia {
+    background-color: rgba(26, 26, 26, 0.9); 
+    border-left: 4px solid #5e1111;
+    padding: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #ccc;
+    transition: transform 0.3s;
+}
+
+.tarjeta-noticia:hover {
+    transform: scale(1.02);
+    border-left-color: #ff0000;
+}
+
+.tarjeta-noticia h4 {
+    margin-top: 0;
+    color: #f0f0f0;
+    text-transform: uppercase;
+}
+
+.fecha-noticia {
+    font-size: 0.8em;
+    color: #888;
+}
+
+/* ------------------- SECCIÓN RESEÑAS ------------------- */
+.contenedor-resenas {
+    display: flex;
+    justify-content: space-between; 
+    margin-top: 30px;
+    gap: 20px; 
+    flex-wrap: wrap;
+}
+
+.tarjeta-resena {
+    background-color: #1a1a1a;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    width: 30%; 
+    text-align: center;
+    
+}
+
+.tarjeta-resena h3 {
+    font-size: 28px;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+.tarjeta-resena p {
+    text-indent: 0; /* Quitamos la sangría general de los párrafos solo para aquí */
+    margin-top: 10px;  
+}
+
+.calaveras {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+/* ------------------- CSS Galeria ------------------- */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.item-galeria {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #444;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.item-galeria:hover {
+    border-color: #5e1111; /* Rojo Baker */
+    transform: scale(1.05);
+}
+
+/* Estilos del Modal */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-contenido {
+    background-color: #1a1a1a;
+    margin: 5% auto;
+    padding: 20px;
+    border: 2px solid #5e1111;
+    width: 80%;
+    max-width: 800px;
+    font-family: 'Courier New', Courier, monospace; /* Tono Winters */
+    color: #ccc;
+}
+
+.contenedor-imagenes-modal {
+    display: flex;
+    gap: 20px; /* Espacio entre las fotos */
+    margin-top: 20px;
+    width: 100%;
+}
+
+.contenedor-imagenes-modal img {
+    flex: 1; 
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: top; 
+    border: 1px solid #444; /* Borde opcional para que pegue con el estilo */
+}
+
+/* --- Estilos para la X de cerrar modal --- */
+.cerrar {
+    cursor: pointer; /*El cursor detecta la x por decefto como un texto, lo forzamos a que sea click */
+    font-size: 35px; 
+    font-weight: bold; 
+    color: #ccc; 
+}
+
+/*Estilos para las fotos dentro del modal*/
+.fotos-modal {
+    display: flex;
+    gap: 20px; 
+    margin-top: 20px;
+    width: 100%;
+}
+
+.fotos-modal img {
+    flex: 1; 
+    width: 100%;
+    height: 350px; 
+    object-fit: cover; 
+    object-position: top; 
+    border: 1px solid #444; 
+}
+/* ------------------- CSS Presupuesto ------------------- */
+.seccion-formulario {
+    background: rgba(0, 0, 0, 0.8); /* Fondo oscuro semitransparente */
+    padding: 30px;
+    border: 1px solid #333;
+    font-family: 'Courier New', Courier, monospace; /* Estilo máquina de escribir */
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #f0f0f0;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    background: #1a1a1a;
+    border: 1px solid #444;
+    color: #ccc;
+}
+
+input:focus {
+    border-color: #5e1111; /* Rojo Baker */
+    outline: none;
+}
+
+.error {
+    color: #ff0000;
+    font-size: 0.8em;
+    display: block;
+    margin-top: 5px;
+}
+
+.boton-enviar {
+    background: #5e1111;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.boton-enviar:hover {
+    background: #8b0000;
+}
+
+.resultado-presupuesto {
+    background-color: #5e1111; /* Rojo Baker */
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 20px 0;
+    font-size: 1.5em;
+    border: 2px solid #ff0000;
+}
+
+.opcion-check {
+    margin: 10px 0;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.nota {
+    font-size: 0.7em;
+    color: #8dbb5e; /* Verde rancio */
+    font-style: italic;
+}
+
+.boton-reset {
+    background: transparent;
+    color: #888;
+    border: 1px solid #444;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.boton-reset:hover {
+    color: white;
+    border-color: #888;
+}
+
+/* ------------------- CSS Contactanos ------------------- */
+#mapa { 
+    height: 450px; 
+    width: 100%; 
+    border: 3px solid #5e1111;
+    margin-top: 20px; 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    color: #000;
+}
+
+/* ------------------- FOOTER ------------------- */
+footer {
+    background-color: rgba(255, 255, 255, 0.5);
+    width: 22%;
+    height: auto; 
+    border-radius: 100px;
+    margin: 40px auto;
+}
+
+.RRSS{
+    width:60px; 
+    height:60px;
+    margin-top: 15px;
+}
+
+.direccion {
+    font-size: 16px;
+    text-align: center;
+    text-indent: 0; /* Quitamos la sangría general de los párrafos solo para aquí */
+    margin-top: 0;
+    color: #333; 
+}
+
+.legal {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.legal a {
+    color: #555; 
+    transition: color 0.3s;
+}

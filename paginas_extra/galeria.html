@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Resident Evil 7: Biohazard</title>
+        <link rel="stylesheet" href="../css/css.css">
+    </head>
+    <!--Usamos el Header para el menú de navegación-->
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="../index.html"><img src="../img/Capcomlogo.png" width="40" height="40" alt="logo Empresa"></a></li>
+                    <li><a href="../index.html">Página Principal</a></li>
+                    <li><a href="../paginas_extra/galeria.html"><img src="../img/umbrella.jpg"  width="40" height="40" alt="página actual"></a></li>
+                    <li><a href="../paginas_extra/presupuesto.html">Presupueso inicial</a></li>
+                    <li><a href="../paginas_extra/contacto.html">Contactanos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <p class="titulo">GALERÍA DE EVIDENCIAS</p>
+            <p class="subtitulo">Haz clic en un archivo para ver los detalles</p>
+
+            <div class="galeria-grid">
+                <div class="item-galeria" onclick="abrirModal('ethan')">
+                    <p>Sujeto: Ethan Winters</p>
+                </div>
+                <div class="item-galeria" onclick="abrirModal('mia')">
+                    <p>Sujeto: Mia Winters</p>
+                </div>
+                <div class="item-galeria" onclick="abrirModal('jack')">
+                    <p>Sujeto: Jack Baker</p>
+                </div>
+                <div class="item-galeria" onclick="abrirModal('margarite')">
+                    <p>Sujeto: Margarite Baker</p>
+                </div>
+                <div class="item-galeria" onclick="abrirModal('lucas')">
+                    <p>Sujeto: Lucas Baker</p>
+                </div>
+                <div class="item-galeria" onclick="abrirModal('zoe')">
+                    <p>Sujeto: Zoe Baker</p>
+                </div>
+            </div>
+
+            <div id="modalGaleria" class="modal">
+                <div class="modal-contenido">
+                    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+                    <div id="info-modal">
+                        </div>
+                </div>
+            </div>
+        </main>
+
+        <script src="../js/galeria.js"></script>
+        
+        <!--Usamos el Footer para las redes sociales-->
+        <footer class="centrado">
+
+            <a href="https://www.instagram.com/officialpvz/?hl=es">
+                <img class="RRSS" src="../img/Instagram.png" alt="instagram" width="1000" height="1000">
+            </a>
+            <a href="https://www.facebook.com/plantsversuszombies/?locale=es_ES">
+                <img class="RRSS" src="../img/Facebookpng.png" alt="facebook" width="1200" height="1201">
+            </a>
+            <a href="https://x.com/plantsvszombies?lang=es">
+                <img class="RRSS" src="../img/Twitter.png" alt="X" width="512" height="512"> 
+            </a>
+
+            <p class="direccion">
+                CapCom <br>
+                C. Teruel, 28934 Móstoles, Madrid
+            </p>
+
+            <div class="legal">
+                <p>Aviso Legal | Política de Privacidad</p>
+            </div>
+            
+        </footer>
+
+    </body>
+</html>
